@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "show_edit_predictions": false,
   "format_on_save": "on",
   "agent_servers": {
     "claude-acp": {
@@ -55,10 +56,8 @@
   "lsp": {
     "intelephense": {
       "settings": {
-        "intelephense": {
-          "diagnostics": {
-            "undefinedProperties": false,
-          },
+        "diagnostics": {
+          "undefinedProperties": false,
         },
       },
     },
