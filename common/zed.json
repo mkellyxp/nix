@@ -7,7 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "show_edit_predictions": false,
+  "show_edit_predictions": true,
   "format_on_save": "on",
   "agent_servers": {
     "claude-acp": {
@@ -26,6 +26,10 @@
   },
   "agent": {
     "dock": "right",
+    "inline_assistant_model": {
+      "provider": "zed.dev",
+      "model": "claude-haiku-4-5",
+    },
   },
   "languages": {
     "PHP": {
